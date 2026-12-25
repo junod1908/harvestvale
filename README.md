@@ -1,5 +1,11 @@
 # HARVESTVALE — every harvest builds the village: 12 districts, 96 landmarks, 288 tasks
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/junod1908/harvestvale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/junod1908/harvestvale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
+Plant in the morning, sell at the market by dusk, and watch the coins become cottages, workshops, and festival lights across the valley.
+
 Turn an inherited wheat patch into a village by hauling each harvest to buyers across the valley and investing the proceeds back home.
 
 Open **game/index.html** in a modern desktop browser. Everything runs locally, including the vector art and Web Audio score. There are no dependencies, downloads or build steps.
