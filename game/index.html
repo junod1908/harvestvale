@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#123c35" />
+    <title>
+      HARVESTVALE — every harvest builds the village: 12 districts, 96 landmarks, 288 tasks
+    </title>
+    <style>
+      body {
+        margin: 0;
+        background: #123c35;
+        display: grid;
+        place-items: center;
+        height: 100dvh;
+      }
+      canvas {
+        width: min(100vw, 177.77778dvh);
+        height: auto;
+        touch-action: manipulation;
+      }
+      canvas:focus-visible {
+        outline: 3px solid #ffcf47;
+        outline-offset: -3px;
+      }
+      output {
+        position: absolute;
+        clip-path: inset(50%);
+      }
+    </style>
+  </head>
+  <body>
+    <canvas
+      tabindex="0"
+      width="1280"
+      height="720"
+      aria-label="Harvestvale. Press Enter to start, WASD to move, E to act, H for controls."
+    ></canvas>
+    <output aria-live="polite"></output>
+    <script src="src/world-data.js"></script>
+    <script src="src/art.js"></script>
+    <script src="src/cover.js"></script>
+    <script src="src/audio.js"></script>
+    <script src="src/input.js"></script>
+    <script src="src/player.js"></script>
+    <script src="src/farming.js"></script>
+    <script src="src/livestock.js"></script>
+    <script src="src/economy.js"></script>
+    <script src="src/buildings.js"></script>
+    <script src="src/npcs.js"></script>
+    <script src="src/tasks.js"></script>
+    <script src="src/weather.js"></script>
+    <script src="src/render-world.js"></script>
+    <script src="src/map.js"></script>
+    <script src="src/hud.js"></script>
+    <script src="src/main.js"></script>
+  </body>
+</html>
